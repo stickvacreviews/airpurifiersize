@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Air Purifier Room Size &amp; CADR Calculator — AHAM ACH Guide &amp; Reviews</title>
+    <meta
+      name="description"
+      content="Calculate exact air purifier Smoke CADR from cubic-foot room volume, ceiling height, target ACH (4 to 6 ACH), bedroom noise headroom, and carbon odor filtration needs."
+    />
+    <link rel="canonical" href="https://airpurifiersize.github.io/" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="theme-color" content="#195c4a" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Air Purifier Room Size &amp; CADR Calculator — AHAM ACH Guide &amp; Reviews" />
+    <meta
+      property="og:description"
+      content="Match True HEPA air purifiers to your room volume, tall ceilings, wildfire smoke ACH targets, and quiet bedroom acoustics."
+    />
+    <meta property="og:url" content="https://airpurifiersize.github.io/" />
+    <meta property="og:image" content="https://airpurifiersize.github.io/og-card.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://airpurifiersize.github.io/og-card.svg" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "Air Purifier Room Size & CADR Calculator",
+            "url": "https://airpurifiersize.github.io/",
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "Any",
+            "isAccessibleForFree": true,
+            "description": "Interactive cubic-foot air volume, ACH turnover, Smoke CADR, and quiet-mode headroom sizing calculator with editorial air purifier reviews."
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How do you calculate the right CADR for a room with tall ceilings?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Multiply room length, width, and ceiling height to get cubic-foot air volume, multiply by your target air changes per hour (4.8 ACH for AHAM allergies or 6 ACH for wildfire smoke), and divide by 60 to get minimum Smoke CADR in CFM."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Why should bedroom air purifiers be oversized by 35% in rated CADR?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Manufacturer CADR scores are measured on the loudest maximum fan speed. Sizing up by roughly 1.35x lets you run the purifier on a quiet medium setting overnight while still achieving full room air turnover."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do I need pelletized activated carbon for wildfire smoke and pet odors?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "True HEPA filters trap fine PM2.5 smoke particles and allergens, but only activated carbon adsorbs gaseous VOCs and odors. Thin carbon-coated sheets saturate rapidly during wildfire smoke or heavy cooking, whereas pelletized or thick granular carbon beds last much longer."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "VideoObject",
+            "name": "How to Choose an Air Purifier: CADR, Room Size, HEPA Filters Explained",
+            "description": "SpecVoca technical breakdown explaining Smoke CADR ratings, room volume math, ACH air exchanges, and True HEPA versus carbon filter stages.",
+            "thumbnailUrl": "https://i.ytimg.com/vi/rwg9cPzfjvY/hqdefault.jpg",
+            "embedUrl": "https://www.youtube-nocookie.com/embed/rwg9cPzfjvY",
+            "uploadDate": "2024-01-01"
+          },
+          {
+            "@type": "VideoObject",
+            "name": "Air Purifier Buying Guide: CADR, Filters and Room Size",
+            "description": "BuyersRadar practical guide to matching air purifier CADR, acoustic output, and filter media to bedrooms and open living spaces.",
+            "thumbnailUrl": "https://i.ytimg.com/vi/2LPCj6DGmyw/hqdefault.jpg",
+            "embedUrl": "https://www.youtube-nocookie.com/embed/2LPCj6DGmyw",
+            "uploadDate": "2024-01-01"
+          }
+        ]
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="hero-hdr">
+      <div class="container hdr-flex">
+        <div>
+          <span class="hero-badge">AHAM CADR &amp; ACH SIZING GUIDE // TRUE VOLUME MATH</span>
+          <h1>Air Purifier Room Size &amp; CADR Calculator</h1>
+          <p class="subtitle">
+            Calculate true cubic-foot Smoke CADR, bedroom quiet-mode headroom, and carbon filtration priority—then compare reviewed True HEPA models side by side.
+          </p>
+        </div>
+        <div class="hdr-actions no-print">
+          <button id="copy-link-btn" type="button" class="btn-large secondary">Copy Sizing Link</button>
+          <button id="print-btn" type="button" class="btn-large secondary">Print Sizing Card</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="disclosure-banner" aria-label="Affiliate disclosure">
+        <strong>Affiliate Disclosure:</strong> As an Amazon Associate I earn from qualifying purchases.
+        All CADR sizing formulas follow AHAM AC-1 volume turnover standards; model links open live Amazon listings with no hardcoded pricing.
+      </section>
+
+      <section class="result-cards" aria-label="Calculated air purifier sizing summary" aria-live="polite">
+        <div class="stat-card">
+          <span class="stat-label">ROOM AIR VOLUME</span>
+          <strong class="stat-num" id="out-volume">2,160 cu ft</strong>
+          <span class="stat-sub" id="out-area">270 sq ft · 18 × 15 × 8 ft</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">MIN SMOKE CADR</span>
+          <strong class="stat-num" id="out-min-cadr">173 CFM</strong>
+          <span class="stat-sub" id="out-ach-note">Required for 4.8 ACH turnover</span>
+        </div>
+        <div class="stat-card accent-card">
+          <span class="stat-label">RECOMMENDED RATED CADR</span>
+          <strong class="stat-num" id="out-rec-cadr">234 CFM</strong>
+          <span class="stat-sub" id="out-quiet-note">1.35× quiet headroom for medium speed</span>
+        </div>
+        <div class="stat-card accent-card">
+          <span class="stat-label">CARBON PRIORITY</span>
+          <strong class="stat-num compact-num" id="out-carbon">Standard</strong>
+          <span class="stat-sub" id="out-carbon-note">Standard carbon sheet handles light odors</span>
+        </div>
+      </section>
+
+      <div class="calc-grid">
+        <section class="panel" aria-labelledby="inputs-heading">
+          <h2 id="inputs-heading">1. Room Volume &amp; Air Quality Inputs</h2>
+
+          <div class="three-col">
+            <div class="field-group">
+              <label for="in-length">Length (ft)</label>
+              <input id="in-length" type="number" min="6" max="60" step="1" value="18" />
+            </div>
+            <div class="field-group">
+              <label for="in-width">Width (ft)</label>
+              <input id="in-width" type="number" min="6" max="60" step="1" value="15" />
+            </div>
+            <div class="field-group">
+              <label for="in-ceiling">Ceiling (ft)</label>
+              <input id="in-ceiling" type="number" min="7" max="16" step="0.5" value="8" />
+            </div>
+          </div>
+          <span class="hint" style="margin-bottom: 16px">
+            Standard bedrooms are 8–9 ft tall; vaulted living rooms (10–14 ft) add 25%–75% more cubic air volume than floor-area charts assume.
+          </span>
+
+          <div class="field-group">
+            <label for="in-goal">Primary Filtration Goal (Target ACH)</label>
+            <select id="in-goal">
+              <option value="general-dust">General Dust &amp; Everyday Air (4.0 ACH)</option>
+              <option value="allergies-asthma" selected>Allergies &amp; Asthma — AHAM Standard (4.8 ACH)</option>
+              <option value="wildfire-smoke">Wildfire Smoke &amp; Heavy PM2.5 (6.0 ACH + Heavy Carbon)</option>
+            </select>
+          </div>
+
+          <div class="field-group">
+            <label for="in-noise">Noise Sensitivity &amp; Fan Speed Headroom</label>
+            <select id="in-noise">
+              <option value="bedroom-quiet" selected>Bedroom / Quiet Focus (1.35× CADR to run on medium speed)</option>
+              <option value="living-normal">Living Room / Normal Acoustics (1.0× rated CADR)</option>
+            </select>
+          </div>
+
+          <div class="field-group">
+            <label for="in-odors">Pets, Cooking Fumes &amp; Gas Odors</label>
+            <select id="in-odors">
+              <option value="none" selected>None / Minimal Household Odors</option>
+              <option value="pets-cooking">Pets / Heavy Cooking (Prioritize Pelletized Carbon)</option>
+            </select>
+          </div>
+        </section>
+
+        <section class="panel" aria-labelledby="diagram-heading">
+          <h2 id="diagram-heading">2. Live Room Volume &amp; CADR Turnover Diagram</h2>
+          <div id="room-svg-wrap" class="svg-frame"></div>
+          <p class="editorial-tip" id="sizing-tip" aria-live="polite"></p>
+          <div class="troubleshoot-box">
+            <strong>Placement &amp; Real-World Sizing Notes:</strong>
+            <ul>
+              <li><strong>Keep 12–18 inches of intake clearance</strong> away from curtains, beds, and corners so clean air circulates across the whole room.</li>
+              <li><strong>Open-plan rooms over 450 CFM need?</strong> Pairing two mid-size purifiers at opposite ends often beats one maxed-out tower on both acoustics and circulation.</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+
+      <section class="panel" aria-labelledby="compare-heading">
+        <div class="panel-head">
+          <h2 id="compare-heading">3. Side-by-Side Specs Comparison Table</h2>
+          <span class="hint">Live Fit Verdicts and real achieved ACH recalculated for your exact room volume</span>
+        </div>
+        <div class="table-scroll">
+          <table class="specs-table" aria-label="Air purifier side-by-side specification comparison">
+            <thead>
+              <tr>
+                <th scope="col">Model &amp; Best For</th>
+                <th scope="col">Fit Verdict</th>
+                <th scope="col">Smoke CADR</th>
+                <th scope="col">Your Room ACH</th>
+                <th scope="col">4.8 ACH Area</th>
+                <th scope="col">Noise (dB)</th>
+                <th scope="col">Carbon Media</th>
+                <th scope="col" class="no-print">Amazon</th>
+              </tr>
+            </thead>
+            <tbody id="comparison-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel" aria-labelledby="reviews-heading">
+        <div class="panel-head">
+          <h2 id="reviews-heading">4. Editorial Model Reviews &amp; Fit Verdicts</h2>
+          <span class="hint">Ranked for your room dimensions, target ACH, acoustic profile, and carbon odor needs</span>
+        </div>
+        <div id="review-cards" class="review-cards"></div>
+      </section>
+
+      <section class="panel media-panel no-print" aria-labelledby="visual-heading">
+        <div class="panel-head">
+          <h2 id="visual-heading">5. Placement Diagrams &amp; Expert Video Guides</h2>
+          <span class="hint">Visual room airflow placement, multi-stage filter anatomy, and independent video reviews</span>
+        </div>
+
+        <div class="media-grid">
+          <figure class="media-card">
+            <img
+              src="./images/livingroom-hepa-guide.png"
+              alt="Clean modern living room illustrating optimal True HEPA air purifier placement with unobstructed airflow circulation"
+              loading="lazy"
+            />
+            <figcaption>
+              <strong>Unobstructed Room Circulation:</strong> Place your purifier away from tight corners so intake grilles pull stale air across the living zone.
+            </figcaption>
+          </figure>
+          <figure class="media-card">
+            <img
+              src="./images/hepa-filter-layers.png"
+              alt="Exploded technical illustration of three-stage air purifier filtration showing washable pre-filter, pelletized activated carbon, and pleated True HEPA media"
+              loading="lazy"
+            />
+            <figcaption>
+              <strong>3-Stage Filtration Anatomy:</strong> Washable mesh captures hair and lint, pelletized carbon adsorbs VOC gases, and pleated HEPA traps 99.97% of 0.3 µm particles.
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="media-grid" style="margin-top: 16px">
+          <div class="video-card">
+            <button
+              type="button"
+              class="yt-facade"
+              data-yt-id="rwg9cPzfjvY"
+              data-yt-title="How to Choose an Air Purifier: CADR, Room Size, HEPA Filters Explained"
+              aria-label="Play video: How to Choose an Air Purifier: CADR, Room Size, HEPA Filters Explained"
+            >
+              <img
+                src="https://i.ytimg.com/vi/rwg9cPzfjvY/hqdefault.jpg"
+                alt="Video thumbnail: How to Choose an Air Purifier CADR Room Size HEPA Filters Explained"
+                loading="lazy"
+              />
+              <span class="play-pill">▶ Play CADR Explainer</span>
+            </button>
+            <div class="video-meta">
+              <strong>How to Choose an Air Purifier: CADR, Room Size, HEPA Filters Explained</strong>
+              <span class="hint">SpecVoca · Click to play embedded YouTube guide</span>
+            </div>
+          </div>
+
+          <div class="video-card">
+            <button
+              type="button"
+              class="yt-facade"
+              data-yt-id="2LPCj6DGmyw"
+              data-yt-title="Air Purifier Buying Guide: CADR, Filters and Room Size"
+              aria-label="Play video: Air Purifier Buying Guide: CADR, Filters and Room Size"
+            >
+              <img
+                src="https://i.ytimg.com/vi/2LPCj6DGmyw/hqdefault.jpg"
+                alt="Video thumbnail: Air Purifier Buying Guide CADR Filters and Room Size"
+                loading="lazy"
+              />
+              <span class="play-pill">▶ Play Buying Guide</span>
+            </button>
+            <div class="video-meta">
+              <strong>Air Purifier Buying Guide: CADR, Filters and Room Size</strong>
+              <span class="hint">BuyersRadar · Click to play embedded YouTube guide</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel faq-panel no-print" aria-labelledby="faq-heading">
+        <h2 id="faq-heading">Frequently Asked Questions</h2>
+        <details class="faq-item" open>
+          <summary>How do you calculate the right CADR for a room with tall ceilings?</summary>
+          <p>
+            Multiply room length, width, and ceiling height to find total cubic-foot air volume, multiply by your target air changes per hour (4.8 ACH for AHAM allergy protection or 6.0 ACH for wildfire smoke), then divide by 60 to find your minimum Smoke CADR in CFM.
+          </p>
+        </details>
+        <details class="faq-item" open>
+          <summary>Why should bedroom air purifiers be oversized by 35% in rated CADR?</summary>
+          <p>
+            AHAM CADR ratings are measured at maximum fan speed, which is often 50–55 dB—too loud for light sleepers. Adding 1.35× headroom lets the unit run smoothly on medium speed overnight while still delivering your target air turnover.
+          </p>
+        </details>
+        <details class="faq-item">
+          <summary>Do I need pelletized activated carbon for wildfire smoke and pet odors?</summary>
+          <p>
+            True HEPA media traps fine PM2.5 particles, pollen, and dander, but gases and odors pass straight through HEPA fibers. Models with heavy pelletized or thick granular carbon beds retain VOCs and kitchen or pet smells far longer than thin sprayed-carbon sheets.
+          </p>
+        </details>
+      </section>
+    </main>
+
+    <footer class="site-ftr">
+      <div class="container ftr-row">
+        <span>airpurifiersize · MIT Open Source · Independent AHAM CADR &amp; ACH Sizing Reference</span>
+        <span>As an Amazon Associate I earn from qualifying purchases.</span>
+      </div>
+    </footer>
+
+    <script type="module" src="./app.mjs"></script>
+  </body>
+</html>

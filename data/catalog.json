@@ -1,0 +1,198 @@
+[
+  {
+    "id": "coway-ap1512hh",
+    "name": "Coway Airmega AP-1512HH Mighty",
+    "category": "purifier",
+    "bestFor": "Best Overall Value",
+    "smokeCadr": 233,
+    "dustCadr": 246,
+    "pollenCadr": 240,
+    "ahamSqFt48": 361,
+    "minNoiseDb": 24,
+    "maxNoiseDb": 54,
+    "filterType": "True HEPA + Carbon Sheet",
+    "carbonGrade": "standard",
+    "carbonType": "thin activated carbon sheet",
+    "washablePreFilter": true,
+    "energyStar": true,
+    "searchQuery": "Coway Airmega AP-1512HH Mighty True HEPA Air Purifier",
+    "review": "A long-running benchmark for mid-sized bedrooms and home offices, the Coway Mighty pairs strong AHAM-verified particulate filtration (233 CFM Smoke CADR) with an eco standby mode that cuts power draw when air stays clean. Its compact square footprint fits comfortably beside nightstands and desks without overpowering room acoustics on low or medium speed.",
+    "pros": [
+      "Proven 233 CFM Smoke CADR covers up to 361 sq ft at 4.8 ACH",
+      "Washable mesh pre-filter extends True HEPA life and catches pet hair",
+      "Energy-saving Eco Mode powers down the fan when air remains clean"
+    ],
+    "cons": [
+      "Thin fiber carbon sheet saturates faster under heavy cooking or wildfire smoke",
+      "Optional bipolar ionizer must be toggled off manually if you prefer pure mechanical filtration"
+    ]
+  },
+  {
+    "id": "winix-5500-2",
+    "name": "Winix 5500-2 Air Purifier",
+    "category": "purifier",
+    "bestFor": "Best Washable Carbon",
+    "smokeCadr": 232,
+    "dustCadr": 243,
+    "pollenCadr": 246,
+    "ahamSqFt48": 360,
+    "minNoiseDb": 27,
+    "maxNoiseDb": 55,
+    "filterType": "True HEPA + Washable AOD Carbon Pellets",
+    "carbonGrade": "heavy",
+    "carbonType": "washable pelletized carbon filter",
+    "washablePreFilter": true,
+    "energyStar": true,
+    "searchQuery": "Winix 5500-2 Air Purifier True HEPA Washable AOC Carbon",
+    "review": "The Winix 5500-2 stands out in the mid-size class thanks to its genuine pelletized Advanced Odor Control (AOC) carbon tray, which outperforms coated fiber sheets against pet smells, kitchen VOCs, and wildfire haze. It delivers virtually identical particulate speed to the Coway Mighty while offering a taller vertical air intake and an intuitive light-sensing sleep mode.",
+    "pros": [
+      "Genuine pelletized carbon filter traps odors and smoke VOCs far better than carbon sheets",
+      "Washable pre-filter and rinsable carbon tray keep ongoing maintenance straightforward",
+      "Automatic ambient light sensor dims panel LEDs and drops fan speed at bedtime"
+    ],
+    "cons": [
+      "Slightly taller tower footprint and higher 27 dB sleep floor than ultra-quiet bedroom units",
+      "PlasmaWave ionizer defaults to on after power loss and should be toggled off for ion-free use"
+    ]
+  },
+  {
+    "id": "levoit-core-300s",
+    "name": "Levoit Core 300-P / Core 300S",
+    "category": "purifier",
+    "bestFor": "Best Compact Bedroom",
+    "smokeCadr": 141,
+    "dustCadr": 140,
+    "pollenCadr": 145,
+    "ahamSqFt48": 219,
+    "minNoiseDb": 24,
+    "maxNoiseDb": 48,
+    "filterType": "3-Stage Cylindrical HEPA + Granular Carbon",
+    "carbonGrade": "standard",
+    "carbonType": "compact granular carbon layer",
+    "washablePreFilter": false,
+    "energyStar": true,
+    "searchQuery": "Levoit Core 300S Core 300-P Air Purifier",
+    "review": "Built specifically for smaller bedrooms, nurseries, and dorms up to 219 sq ft at 4.8 ACH, the Levoit Core 300-P and smart Core 300S deliver whisper-quiet 24 dB night acoustics with zero ionizers. Its 360-degree cylindrical intake pulls air evenly from any corner and offers specialty filter cartridges for wildfire smoke or pet allergens.",
+    "pros": [
+      "Ultra-quiet 24 dB sleep mode with complete display-off option for dark bedrooms",
+      "Purely mechanical filtration with no ionizer or ozone emission concerns",
+      "Tiny 8.7-inch cylindrical footprint sits easily on a dresser or side table"
+    ],
+    "cons": [
+      "141 CFM Smoke CADR is undersized for living rooms or open-plan spaces",
+      "All-in-one drum filter lacks a separately washable snap-out mesh pre-filter"
+    ]
+  },
+  {
+    "id": "levoit-core-600s",
+    "name": "Levoit Core 600S-P Large Room",
+    "category": "purifier",
+    "bestFor": "Best Open Living Spaces",
+    "smokeCadr": 410,
+    "dustCadr": 410,
+    "pollenCadr": 410,
+    "ahamSqFt48": 635,
+    "minNoiseDb": 26,
+    "maxNoiseDb": 55,
+    "filterType": "3-Stage Large-Drum HEPA + Granular Carbon",
+    "carbonGrade": "heavy",
+    "carbonType": "high-capacity granular carbon drum",
+    "washablePreFilter": false,
+    "energyStar": true,
+    "searchQuery": "Levoit Core 600S-P Large Room Air Purifier",
+    "review": "When open-concept living rooms, high ceilings, or wildfire smoke alerts push your required CADR above 300 CFM, the Levoit Core 600S-P delivers heavy-duty 410 CFM airflow across smoke, dust, and pollen. A laser PM2.5 dust sensor provides real-time numeric particle readings on top of the housing and drives responsive auto-speed ramps.",
+    "pros": [
+      "High 410 CFM Smoke CADR clears 635 sq ft at 4.8 ACH or handles vaulted ceilings with ease",
+      "Built-in laser PM2.5 sensor displays live particle counts and automates fan speeds",
+      "Deep granular carbon drum provides solid odor and smoke VOC reduction"
+    ],
+    "cons": [
+      "Large cylindrical drum filter is bulkier to vacuum and replace than flat pre-filters",
+      "Max fan speed is loud at 55 dB, though medium speeds move ample air quietly"
+    ]
+  },
+  {
+    "id": "coway-airmega-400",
+    "name": "Coway Airmega 400",
+    "category": "purifier",
+    "bestFor": "Best Heavy Smoke & Odors",
+    "smokeCadr": 350,
+    "dustCadr": 350,
+    "pollenCadr": 350,
+    "ahamSqFt48": 542,
+    "minNoiseDb": 22,
+    "maxNoiseDb": 52,
+    "filterType": "Dual-Side Max2 True HEPA + Pellet Carbon",
+    "carbonGrade": "heavy",
+    "carbonType": "dual-side pelletized activated carbon",
+    "washablePreFilter": true,
+    "energyStar": true,
+    "searchQuery": "Coway Airmega 400 True HEPA Air Purifier",
+    "review": "Engineered around dual left-and-right filter bays, the Coway Airmega 400 combines 350 CFM Smoke CADR with two thick Max2 combined True HEPA and pelletized carbon cassettes. Because airflow splits across twice the filter surface area, it maintains an exceptionally quiet 22 dB low setting and moves serious clean air on medium speed without harsh whine.",
+    "pros": [
+      "Dual-side intake packs substantial pelletized carbon for severe wildfire smoke and pet odors",
+      "Remarkably quiet 22 dB low speed and smooth acoustic profile on medium fan settings",
+      "Dual washable pre-filters pull out cleanly from both sides for quick vacuuming"
+    ],
+    "cons": [
+      "Wide boxy chassis requires clearance on both left and right intake sides",
+      "Dual Max2 filter packs require replacing two cartridges per maintenance cycle"
+    ]
+  },
+  {
+    "id": "blueair-211i-max",
+    "name": "Blueair Blue Pure 211i Max",
+    "category": "purifier",
+    "bestFor": "Best Whisper-Quiet Large Room",
+    "smokeCadr": 410,
+    "dustCadr": 410,
+    "pollenCadr": 410,
+    "ahamSqFt48": 635,
+    "minNoiseDb": 23,
+    "maxNoiseDb": 53,
+    "filterType": "HEPASilent Dual-Filtration + Carbon Layer",
+    "carbonGrade": "standard",
+    "carbonType": "carbon-impregnated media layer",
+    "washablePreFilter": true,
+    "energyStar": true,
+    "searchQuery": "Blueair Blue Pure 211i Max Air Purifier",
+    "review": "Blueair's flagship 211i Max pairs an ultra-open electrostatic-assisted HEPASilent filter with a large top-exhaust fan, hitting 410 CFM Smoke CADR while staying impressively hushed at 23 dB on low. Its machine-washable outer fabric sleeve traps lint and pet fur before it ever reaches the inner pleated media, making it a favorite for open bedrooms and lounges.",
+    "pros": [
+      "Class-leading 410 CFM airflow-to-noise ratio makes quiet medium-speed operation effortless",
+      "Machine-washable fabric pre-filter sleeve traps pet hair and doubles as minimalist decor",
+      "Integrated PM2.5 sensor, RealTrack filter life tracking, and zero-ozone CARB certification"
+    ],
+    "cons": [
+      "Lighter carbon layer is less aggressive on heavy cooking or wildfire gases than pellet-bed units",
+      "Tall floor-standing cylinder requires unobstructed 360-degree breathing space"
+    ]
+  },
+  {
+    "id": "pm25-laser-monitor",
+    "name": "Indoor PM2.5 Air Quality & Laser Dust Monitor",
+    "category": "accessory",
+    "bestFor": "Essential Verification Tool",
+    "smokeCadr": null,
+    "dustCadr": null,
+    "pollenCadr": null,
+    "ahamSqFt48": null,
+    "minNoiseDb": 0,
+    "maxNoiseDb": 0,
+    "filterType": "Laser PM2.5 / PM10 / AQI Sensor",
+    "carbonGrade": "accessory",
+    "carbonType": "independent verification sensor",
+    "washablePreFilter": false,
+    "energyStar": false,
+    "searchQuery": "Indoor PM2.5 Air Quality Laser Dust Monitor",
+    "review": "Built-in purifier air sensors only sample air inches from the unit's own exhaust plume, often reporting 'clean' while the far side of a bedroom still holds wildfire smoke or cooking aerosols. A standalone laser PM2.5 monitor lets you verify true room-wide particulate drop (targeting under 12 µg/m³) and dial in the quietest effective fan speed.",
+    "pros": [
+      "Measures actual breathing-zone PM2.5 across the room rather than right next to the purifier",
+      "Confirms when filters are clogged or when doors/windows leak wildfire smoke indoors",
+      "Helps avoid running fans louder than necessary once PM2.5 drops into single digits"
+    ],
+    "cons": [
+      "Standalone optical sensors require periodic gentle dusting to avoid drift",
+      "Does not measure gaseous VOCs unless paired with a dedicated TVOC sensor"
+    ]
+  }
+]
